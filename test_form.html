@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mock Job Application Form</title>
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: 40px auto; padding: 20px; border: 1px solid #ccc; border-radius: 8px; background: #f9f9f9; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; font-weight: bold; margin-bottom: 5px; }
+        input[type="text"], input[type="email"], input[type="tel"], textarea { width: 100%; padding: 8px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; }
+        button { padding: 10px 15px; background: #28a745; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        button:hover { background: #218838; }
+    </style>
+</head>
+<body>
+    <h1>Mock Job Application</h1>
+    <form id="job-app-form" onsubmit="event.preventDefault(); alert('Form submitted successfully!');">
+        <div class="form-group">
+            <label for="first_name">First Name</label>
+            <input type="text" id="first_name" name="first_name" required>
+        </div>
+        <div class="form-group">
+            <label for="last_name">Last Name</label>
+            <input type="text" id="last_name" name="last_name" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required>
+        </div>
+        <div class="form-group">
+            <label for="linkedin">LinkedIn Profile</label>
+            <input type="text" id="linkedin" name="linkedin">
+        </div>
+        <div class="form-group">
+            <label for="cv_file">Upload CV (PDF)</label>
+            <input type="file" id="cv_file" name="cv_file" accept=".pdf" required>
+        </div>
+        <div class="form-group">
+            <label for="question_1">Why do you want to join?</label>
+            <textarea id="question_1" name="question_1" rows="4"></textarea>
+        </div>
+        <div class="form-group">
+            <label for="question_2">En sevdiğiniz programlama dili?</label>
+            <input type="text" id="question_2" name="question_2">
+        </div>
+        <div class="form-group">
+            <input type="checkbox" id="terms" name="terms" required>
+            <label style="display:inline;" for="terms">I accept the terms and conditions</label>
+        </div>
+        <button type="submit" id="submit-btn">Submit Application</button>
+    </form>
+</body>
+</html>

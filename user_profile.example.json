@@ -1,0 +1,82 @@
+{
+  "personal_info": {
+    "first_name": "Your",
+    "last_name": "Name",
+    "email": "your.email@example.com",
+    "phone": "+90XXXXXXXXXX",
+    "current_location": "City, Country",
+    "linkedin": "https://linkedin.com/in/your-profile",
+    "github": "https://github.com/your-username"
+  },
+  "location_preferences": {
+    "current_country": "Turkey",
+    "preferred_cities_in_turkey": ["Istanbul", "Izmir", "Ankara"],
+    "open_to_remote": true,
+    "open_to_relocation": true,
+    "relocation_requirements": [
+      "Job must explicitly mention visa sponsorship, relocation support, or work permit assistance",
+      "OR the job must be fully remote with no physical presence requirement"
+    ],
+    "disqualification_rules": [
+      "If the job is in a foreign city AND does NOT mention remote, visa sponsorship, or relocation support, it is UNSUITABLE",
+      "If the job description says candidates must already be located in a specific foreign city or country, it is UNSUITABLE"
+    ]
+  },
+  "education": {
+    "degree": "B.Sc., Computer Engineering",
+    "institution": "Your University",
+    "location": "City, Country",
+    "duration": "2022 - 2026",
+    "preparatory_year": "Optional prep year details"
+  },
+  "professional_summary": "Junior Software Engineer with hands-on experience in full-stack web development, object-oriented programming, and data science. Proficient in Java, Python, C#, and modern web frameworks.",
+  "experience": [
+    {
+      "role": "AI Engineer Intern",
+      "company": "Example Company",
+      "location": "Remote",
+      "duration": "Jul 2026 - Present",
+      "highlights": [
+        "Training and fine-tuning AI models, data preprocessing, feature engineering, and evaluation.",
+        "Contributing to multi-agent AI architecture and product features."
+      ]
+    },
+    {
+      "role": "Software Development Intern",
+      "company": "Example Software",
+      "location": "City, Country",
+      "duration": "Jul 2025 - Sep 2025",
+      "highlights": [
+        "Worked with .NET / ASP.NET in an enterprise environment.",
+        "Contributed to backend development tasks and professional workflows."
+      ]
+    }
+  ],
+  "technical_skills": {
+    "programming_languages": ["Java", "Python", "C#", "C", "JavaScript"],
+    "web_and_backend": ["FastAPI", "React", "Node.js", "ASP.NET", "REST API design"],
+    "data_science_and_ml": ["NLP", "NumPy", "Pandas", "Scikit-learn"],
+    "databases_and_etl": ["SQL", "NoSQL", "ETL Processes"],
+    "ai_and_llm_orchestration": ["Multi-Agent Systems", "LLM Integration", "RAG"],
+    "core_cs_concepts": ["OOP", "Data Structures & Algorithms"],
+    "tools_and_platforms": ["Git/GitHub", "Linux", "Docker"]
+  },
+  "projects": [
+    {
+      "name": "Multi-Agent AI System",
+      "tech_stack": ["Next.js", "Python"],
+      "description": "Designed and built a multi-agent AI workflow system integrating LLM orchestration."
+    },
+    {
+      "name": "Microservices Application",
+      "tech_stack": ["ASP.NET"],
+      "description": "Developed a microservices-based architecture demonstrating service decomposition and API communication."
+    }
+  ],
+  "languages": {
+    "Turkish": "Native",
+    "English": "C1",
+    "German": "A1"
+  },
+  "cv_local_path": "./cv.pdf"
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Bluesense Mock",
+    "url": "http://127.0.0.1:8000/test-careers-bluesense?add_job=true"
+  },
+  {
+    "name": "Infoera Mock",
+    "url": "http://127.0.0.1:8000/test-careers-infoera?add_job=true"
+  }
+]
