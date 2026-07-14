@@ -1,7 +1,8 @@
-# ApplicationMonster
+# OpenRoles
 
 <div align="center">
   <p><strong>Zero-cost hybrid multi-agent job scout & career automation system</strong></p>
+  <p>Track company career pages, score openings against your profile, and list the roles that actually fit.</p>
 
   [![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
   [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
@@ -27,7 +28,7 @@
 
 ## About the Project
 
-**ApplicationMonster** is a local-first career automation stack designed to run at **near-zero recurring cost**. Instead of brittle CSS selectors, it uses a hybrid approach:
+**OpenRoles** is a local-first career automation stack designed to run at **near-zero recurring cost**. Instead of brittle CSS selectors, it uses a hybrid approach:
 
 - A **FastAPI local bridge** that stores company pages, job deltas, and match results
 - A **scout cycle** that detects career-page changes
@@ -101,8 +102,8 @@ flowchart TD
 ### 1. Clone & create virtualenv
 
 ```bash
-git clone https://github.com/TalhaAntep/ApplicationMonster.git
-cd ApplicationMonster
+git clone https://github.com/TalhaAntep/OpenRoles.git
+cd OpenRoles
 python -m venv .venv
 
 # Windows
@@ -150,7 +151,7 @@ python local_bridge/run_scout.py
 ## Directory Structure
 
 ```
-ApplicationMonster/
+OpenRoles/
 ├── local_bridge/
 │   ├── main.py           # FastAPI app + review UI
 │   ├── scout.py          # Career page delta monitor
